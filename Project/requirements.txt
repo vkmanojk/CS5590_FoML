@@ -1,0 +1,23 @@
+# Hackathon_DependencyParsing.ipynb
+#
+# No deep-learning / neural packages. The parsers, the tagger and the labeler are averaged
+# and structured perceptrons written in numpy; the only scikit-learn use is TruncatedSVD +
+# KMeans for the unsupervised word clusters that stand in for a POS channel.
+#
+# Tested with Python 3.11.0 on:
+#   numpy 2.4.6  pandas 2.3.3  scipy 1.17.1  scikit-learn 1.9.0  joblib 1.5.3
+#   matplotlib 3.11.0  notebook 7.4.7
+#
+# The notebook reads only train.csv and test.csv from its own directory. It needs no network
+# access. It writes submission.csv and a figures/ directory beside itself.
+
+numpy>=1.24
+pandas>=1.5
+scipy>=1.10
+scikit-learn>=1.2
+joblib>=1.2
+matplotlib>=3.6
+
+# to execute the notebook itself
+notebook>=7.0
+ipykernel>=6.0
